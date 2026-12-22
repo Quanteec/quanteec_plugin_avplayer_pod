@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		QggObgr7/hHsFgo+ZmEKPKPIsrk=
+		dJJ8aTHq8IRe55VPqnXuJV4IwFs=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
@@ -18,19 +18,19 @@
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		vChTQPR8BEH0NcC9DLnC0ompNnc=
+		uXW6+mbKkRKCShm/mgii+5ZE4kc=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		QhY/mLwPhLPpsz46VdPpiF6fFek=
+		SUkLRulW7dEV/0Bwdr8vdWO1lz0=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		vChTQPR8BEH0NcC9DLnC0ompNnc=
+		uXW6+mbKkRKCShm/mgii+5ZE4kc=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		mE6WZKacHNcwAHm7rRs3I8R7Ra0=
+		L4Ki9JtYKQB5zxxki9nL2qKYqx8=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
@@ -38,19 +38,19 @@
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		eru+zRaXugWeqzOR6C2gL4hjiyE=
+		SmK02K8Fri0VlyP0g/MR5cFYpYk=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		cdVg5gooLntUe7AwCT+itA/+zmg=
+		OiAZ2fNm79YgbxUBYqZvJ4Yl7Cg=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		eru+zRaXugWeqzOR6C2gL4hjiyE=
+		SmK02K8Fri0VlyP0g/MR5cFYpYk=
 		</data>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		PT1kBy+JAbdSXU1qad1woZx6gyM=
+		Pce3+yS1SBBAi7f9/8BbIiVSIsg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -77,28 +77,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			O4Wfqe5JgfKlrRQ8lhLEKJOsJLcI0T2dpGv/B02a6r4=
+			hQbU8sEu2Y0ha29xD4uZb0u0Ksc1bB6v1MNMiBp5ybU=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i1ykMGPjwJ/jybU4exyZdDD+bI83idNmLQathxnqH/A=
+			KcHx9kt2bHIgcvJ8NMFxVXwauDwEvi4xcq1E4ZbZ0DU=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O4Wfqe5JgfKlrRQ8lhLEKJOsJLcI0T2dpGv/B02a6r4=
+			hQbU8sEu2Y0ha29xD4uZb0u0Ksc1bB6v1MNMiBp5ybU=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zCwz0zGor5UC50jTxR4YiTO85C4xmgyqZ89WI8qtX4=
+			jpGzbPbMAWXeGAR8/Z5BHiG6UZocCHXtUzUE2Q58duI=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
@@ -112,28 +112,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			u90D8giorNV2dB4UJfGAng90AryMVlSdFoqFXMRDR+M=
+			s6oRPDyQ5pqNbOI5PSQnjwjKSMM4BXxMWTLDI7I34aI=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LYcgbgD2IdLwjPLbWxjxx5/X49NBxN1oSC809BAsAGI=
+			atSjtQV5APCkA5Ix9ua6cQK2ZHhnmbKXHGk6TIX3b+w=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u90D8giorNV2dB4UJfGAng90AryMVlSdFoqFXMRDR+M=
+			s6oRPDyQ5pqNbOI5PSQnjwjKSMM4BXxMWTLDI7I34aI=
 			</data>
 		</dict>
 		<key>Modules/QuanteecPluginAVPlayer.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2eiMOSrDCeW9gjjpFxcFCTRqXCpEZTfzU0zGmPHNcj8=
+			6sKICIRKBXzabODZgTuv87rD6BaZ6V55dHBCN1R0TSE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
